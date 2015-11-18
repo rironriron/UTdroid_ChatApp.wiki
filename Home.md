@@ -16,7 +16,14 @@
 
 
 ## ListViewの使い方
-* To be written
+* 同じ構造のデータを繰り返し表示するためのView
+* TwitterやGmailを筆頭に、さまざまなアプリで使われている
+* 1マス分の領域をCellと呼ぶ
+* Cell用の画面レイアウトを用意し、アダプタクラスを介してデータを画面に描画する
+* ヘッダーやフッターを付けることも可能
+
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_ChatApp/ListView.png" width="600px">
+
 
 ## データ形式
 * 複雑なデータ構造をプレーンテキストで表現する方法としては、JSONとXMLの2種類が広く使われている
