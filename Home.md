@@ -1,4 +1,7 @@
 # チャットアプリ
+* このサンプルコードでは、HTTP通信を活用して簡易なチャットアプリを実装する方法を紹介する
+ * ちなみに、サーバ側はGoogle Apps Scriptで実装したものを用意した
+* 通信ライブラリを用いたJSONデータの扱い方、ListViewの使い方に注目
 
 #### 確認すべきファイル
 * manifests/AndroidManifest.xml
