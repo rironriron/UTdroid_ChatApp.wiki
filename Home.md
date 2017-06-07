@@ -1,21 +1,21 @@
 # チャットアプリ
 * このサンプルコードでは、HTTP通信を活用して簡易なチャットアプリを実装する方法を紹介する
- * ちなみに、サーバ側はGoogle Apps Scriptで実装したものを用意した
+    * ちなみに、サーバ側はGoogle Apps Scriptで実装したものを用意した
 * 通信ライブラリを用いたJSONデータの扱い方、ListViewの使い方に注目
 
 #### 確認すべきファイル
 * manifests/AndroidManifest.xml
- * アプリの属性情報
+    * アプリの属性情報
 * java/jp.ac.u_tokyo.t.utdroid_chatapp/MainActivity.java
- * ロジック（メイン画面）
+    * ロジック（メイン画面）
 * java/jp.ac.u_tokyo.t.utdroid_chatapp/Message.java
- * ロジック（メッセージを格納するクラス）
+    * ロジック（メッセージを格納するクラス）
 * java/jp.ac.u_tokyo.t.utdroid_chatapp/MessageAdapter.java
- * ロジック（メッセージをListViewに表示するためのクラス）
+    * ロジック（メッセージをListViewに表示するためのクラス）
 * res/layout/activity_main.xml
- * 画面レイアウト（メイン画面）
+    * 画面レイアウト（メイン画面）
 * res/layout/cell_message.xml
- * 画面レイアウト（メッセージの一項目）
+    * 画面レイアウト（メッセージの一項目）
 
 
 ## ListViewの使い方
@@ -33,8 +33,8 @@
 
 #### JSON
 * JSON（JavaScript Object Notation）とは、JavaScriptのオブジェクト表記法をベースとしたデータ記述言語
- * 長所：XMLに比べてオーバーヘッドが少なく、データサイズを抑えられる
- * 短所：XMLと比べると（特に改行やタブを省いた時に）可読性が低い
+    * 長所：XMLに比べてオーバーヘッドが少なく、データサイズを抑えられる
+    * 短所：XMLと比べると（特に改行やタブを省いた時に）可読性が低い
 * 例
 ```
 [
@@ -62,8 +62,8 @@
 
 #### XML
 * XML（Extensible Markup Language）は、タグを用いたマークアップ言語のベースとなる言語仕様
- * 長所：JSONと比べるとタグに名前をつけられる分だけ可読性が高い
- * 短所：JSONに比べてオーバーヘッドが多く、データサイズが大きくなりがち
+    * 長所：JSONと比べるとタグに名前をつけられる分だけ可読性が高い
+    * 短所：JSONに比べてオーバーヘッドが多く、データサイズが大きくなりがち
 * 例
 ```
 <sweets>
